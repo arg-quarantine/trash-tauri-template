@@ -1,0 +1,1 @@
+//reusable query keys for reqct-query hooks

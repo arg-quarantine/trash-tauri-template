@@ -1,0 +1,11 @@
+{
+    "name": "trash-tauri-template",
+    "private": true,
+    "scripts": {
+        "tauri": "tauri dev",
+        "tauri:build": "cd src-tauri && node ../node_modules/@tauri-apps/cli/tauri.js build"
+    },
+    "devDependencies": {
+        "@tauri-apps/cli": "^2.10.1"
+    }
+}

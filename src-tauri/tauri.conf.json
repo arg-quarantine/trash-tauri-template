@@ -1,0 +1,51 @@
+{
+    "productName": "Trash Tauri Template",
+    "version": "0.1.0",
+    "identifier": "com.me.trash-tauri-template",
+    "build": {
+        "frontendDist": "../frontend/build/client",
+        "devUrl": "http://localhost:5173",
+        "beforeDevCommand": "npm run dev --prefix ./frontend",
+        "beforeBuildCommand": "npm run build --prefix ./frontend"
+    },
+    "app": {
+        "withGlobalTauri": false,
+        "security": {
+            "assetProtocol": {
+                "enable": true,
+                "scope": ["**/*"]
+            },
+            "capabilities": [
+                {
+                    "identifier": "main-window",
+                    "windows": ["main"],
+                    "permissions": [
+                        "core:default",
+                        "core:window:default",
+                        "core:window:allow-start-dragging",
+                        "core:window:allow-close",
+                        "core:window:allow-minimize",
+                        "core:window:allow-toggle-maximize",
+                        "core:window:allow-set-title"
+                    ]
+                }
+            ]
+        },
+        "windows": [
+            {
+                "title": "Trash Tauri Template",
+                "width": 1200,
+                "height": 800,
+                "minWidth": 1200,
+                "minHeight": 800,
+                "decorations": false
+            }
+        ]
+    },
+    "bundle": {
+        "active": true,
+        "publisher": "Argel",
+        "icon": ["icons/icon.ico"]
+    },
+    "plugins": {}
+}
